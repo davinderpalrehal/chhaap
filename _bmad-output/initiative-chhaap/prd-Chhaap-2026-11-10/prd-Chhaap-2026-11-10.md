@@ -12,7 +12,7 @@ _Chhaap means "stamp" in Hindi and Punjabi._
 
 ## 0. Document purpose
 
-This PRD defines v1 of Chhaap, Davi Codes' internal tool for branded, dynamic QR codes. It is written for the owner (who approves scope) and for the downstream architecture, UX and epics work. It builds on the final product brief at `_bmad-output/planning-artifacts/briefs/brief-Chhaap-2026-11-10/` and does not repeat its market research. Terms in §3 Glossary are used exactly throughout. Features are grouped in §4, each with globally numbered requirements (FR-1 to FR-14). Anything inferred without confirmation is tagged `[ASSUMPTION]` and listed in §11. Technical choices and rejected alternatives live in `addendum.md`.
+This PRD defines v1 of Chhaap, Davi Codes' internal tool for branded, dynamic QR codes. It is written for the owner (who approves scope) and for the downstream architecture, UX and epics work. It builds on the final product brief at `_bmad-output/initiative-chhaap/brief-Chhaap-2026-11-10/` and does not repeat its market research. Terms in §3 Glossary are used exactly throughout. Features are grouped in §4, each with globally numbered requirements (FR-1 to FR-14). Anything inferred without confirmation is tagged `[ASSUMPTION]` and listed in §11. Technical choices and rejected alternatives live in `addendum.md`.
 
 ## 1. Vision
 

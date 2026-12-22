@@ -1,0 +1,64 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Set up the project skeleton"
+description = "The monorepo, emulators, locked-down rules, tests and CI are in place, and nothing touches production."
+verify = "CI passes on a pull request, and the rules tests show every client read and write is denied."
+covers = ["R3"]
+after = []
+hitl = false
+risk = "low"
+v6_key = "1-1-set-up-the-project-skeleton"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-team-sign-in-and-a-working-app-shell/acceptance-criteria.md#story-11-set-up-the-project-skeleton", "issue — https://github.com/davinderpalrehal/chhaap/issues/20"]
+
+[[entry]]
+id = 5
+type = "story"
+title = "Adopt Vuetify 4 in apps/web"
+description = "The app shell is built from Vuetify 4 components on top of the brand tokens."
+verify = "The sign-in and home screens use Vuetify, and the accessibility and browser tests pass."
+covers = ["R3"]
+after = [1]
+hitl = false
+risk = "low"
+v6_key = "1-5-adopt-vuetify-4-in-apps-web"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-team-sign-in-and-a-working-app-shell/acceptance-criteria.md#story-15-adopt-vuetify-4-in-appsweb", "issue — https://github.com/davinderpalrehal/chhaap/issues/24"]
+
+[[entry]]
+id = 2
+type = "story"
+title = "Sign in with Google, limited to the team allowlist"
+description = "An allowlisted Google account reaches the app and any other account sees \"not authorised\". A script creates the first owner."
+verify = "A member reaches home, an outsider sees \"not authorised\", and the owner script refuses to run a second time."
+covers = ["R1"]
+after = [5]
+hitl = false
+risk = "low"
+v6_key = "1-2-sign-in-with-google-limited-to-the-team-allowlist"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-team-sign-in-and-a-working-app-shell/acceptance-criteria.md#story-12-sign-in-with-google-limited-to-the-team-allowlist", "issue — https://github.com/davinderpalrehal/chhaap/issues/27"]
+
+[[entry]]
+id = 3
+type = "story"
+title = "Owner manages the team allowlist"
+description = "The owner adds and removes team members' emails on a Team screen that nobody else can open."
+verify = "An added email can sign in straight away, a removed one is refused on its next request, and the owner has no way to remove themselves."
+covers = ["R2"]
+after = [2]
+hitl = false
+risk = "low"
+v6_key = "1-3-owner-manages-the-team-allowlist"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-team-sign-in-and-a-working-app-shell/acceptance-criteria.md#story-13-owner-manages-the-team-allowlist", "issue — https://github.com/davinderpalrehal/chhaap/issues/28"]
+
+[[entry]]
+id = 4
+type = "story"
+title = "First production deploy"
+description = "The app, rules and functions run in the production Firebase project. The owner first sets up the Blaze plan, a budget alert of about $5 a month, and Firestore and Storage in africa-south1."
+verify = "The owner and a member they added sign in at the production address, and another Google account sees \"not authorised\"."
+covers = ["R1", "R3"]
+after = [3]
+hitl = true
+risk = "low"
+v6_key = "1-4-first-production-deploy"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-team-sign-in-and-a-working-app-shell/acceptance-criteria.md#story-14-first-production-deploy", "issue — https://github.com/davinderpalrehal/chhaap/issues/29", "deferred work — _bmad-output/initiative-chhaap/deferred-work.md"]

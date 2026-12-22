@@ -72,7 +72,7 @@ How it is wired (Story 1.5):
 
 ## Planning artifacts
 
-- Spec (canonical contract): `_bmad-output/specs/spec-Chhaap/SPEC.md`
-- Architecture spine (AD-1 to AD-12, pinned stack): `_bmad-output/planning-artifacts/architecture/architecture-Chhaap-2026-11-10/ARCHITECTURE-SPINE.md`
-- Epics and stories: `_bmad-output/planning-artifacts/epics.md`
-- Sprint status: `_bmad-output/implementation-artifacts/sprint-status.yaml`
+- Initiative (canonical contract, CAP-1 to CAP-16): `_bmad-output/initiative-chhaap/initiative-chhaap.md`
+- Architecture spine (AD-1 to AD-12, pinned stack): `_bmad-output/initiative-chhaap/architecture-Chhaap-2026-11-10/architecture-Chhaap-2026-11-10.md`
+- Epics, stories and acceptance criteria: `_bmad-output/initiative-chhaap/tickets/`
+- Status: run `uv run _bmad/method/scripts/tickets.py status _bmad-output/initiative-chhaap`

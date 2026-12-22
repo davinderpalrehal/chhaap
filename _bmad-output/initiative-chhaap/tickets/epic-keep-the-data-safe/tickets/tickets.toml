@@ -1,0 +1,25 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Weekly backup of data and logos"
+description = "All data and logos are copied to separate storage every week, and the owner is told if a run fails. The owner grants the access roles it needs."
+verify = "A run leaves every collection and logo in the backup bucket, which app users cannot read."
+covers = ["R1"]
+after = []
+hitl = true
+risk = "low"
+v6_key = "5-1-weekly-backup-of-data-and-logos"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-keep-the-data-safe/acceptance-criteria.md#story-51-weekly-backup-of-data-and-logos", "issue — https://github.com/davinderpalrehal/chhaap/issues/46"]
+
+[[entry]]
+id = 2
+type = "story"
+title = "Prove a restore works"
+description = "A written runbook restores a real backup. The owner follows it into a separate project or the emulators, never production."
+verify = "From restored data, the owner signs in, opens a library and downloads a code, and the date and result are recorded."
+covers = ["R2"]
+after = [1]
+hitl = true
+risk = "low"
+v6_key = "5-2-prove-a-restore-works"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-keep-the-data-safe/acceptance-criteria.md#story-52-prove-a-restore-works", "issue — https://github.com/davinderpalrehal/chhaap/issues/47"]

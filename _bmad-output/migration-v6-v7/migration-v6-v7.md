@@ -1,7 +1,7 @@
 ---
 type: migration
 title: Move Chhaap's v6 planning files into the v7 ticket tree
-status: approved
+status: done
 created: 2026-12-22
 ---
 
@@ -116,12 +116,24 @@ Moves use `git mv`. Nothing is deleted or pushed.
 
 ## Checks
 
-- [ ] Every v6 file is in the initiative or `archive-v6/`.
-- [ ] Archived files, images and logs match the originals exactly.
-- [ ] `tickets.py status` exits 0 and shows 23 stories: 3 done, 20 to do.
-- [ ] Each finished story has one plan with status `done` and its baseline commit.
-- [ ] Every `covers` id points at a real requirement, and all 14 FRs, OPS-2 and OPS-4 are covered.
-- [ ] Every planning link resolves, except ones already broken in v6, which are listed.
-- [ ] `tickets.py next` offers only 1.3.
-- [ ] Typecheck, lint, unit and rules tests still pass.
-- [ ] The backup is complete and not in any commit.
+- [x] Every v6 file is in the initiative or `archive-v6/`.
+- [x] Archived files, images and logs match the originals exactly.
+- [x] `tickets.py status` exits 0 and shows 23 stories: 3 done, 20 to do.
+- [x] Each finished story has one plan with status `done` and its baseline commit.
+- [x] Every `covers` id points at a real requirement, and all 14 FRs, OPS-2 and OPS-4 are covered.
+- [x] Every planning link resolves, except ones already broken in v6, which are listed.
+- [x] `tickets.py next` offers only 1.3.
+- [x] Typecheck, lint, unit and rules tests still pass.
+- [x] The backup is complete and not in any commit.
+
+## Results (2026-12-22)
+
+All checks above passed. The user confirmed the epics' "Done when" lines on 2026-12-22, unchanged.
+
+- All 32 v6 files are accounted for. Archived files, logs, images and the backup match the originals exactly. Other moved files changed only in their settings block and file references.
+- **Different from the plan:** v7 wants tickets kept to one or two sentences. Each epic therefore has an `acceptance-criteria.md` with the v6 criteria word for word, and every ticket links to its section.
+- **Different from decision 4:** stories 3.3, 5.1 and 5.2 are also marked as needing a person. Their criteria have the owner set up the uptime monitor, grant access roles, and carry out the restore.
+- The initiative lists the spec's CAP ids, each with its FR or OPS number.
+- `tickets.py trace` exits 0. Epic 1 is not "clean" only because its finished v6 plans do not cite the new requirement ids.
+- `status` lists `archive-v6/SPEC.md` as an unadopted run. It is the archived spec and needs no action.
+- Typecheck and lint pass; 78 unit tests pass; 149 rules tests pass and 2 are skipped, the same as before. The browser tests were not run.

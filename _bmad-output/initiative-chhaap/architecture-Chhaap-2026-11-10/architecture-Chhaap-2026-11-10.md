@@ -1,7 +1,7 @@
 ---
 title: 'Architecture: Chhaap'
 name: 'Chhaap'
-type: architecture
+type: architecture-spine
 purpose: build-substrate
 altitude: feature
 paradigm: 'CQRS-lite on Firebase with a shared functional render core'
@@ -11,8 +11,8 @@ created: '2026-11-10'
 updated: '2026-11-12'
 binds: [FR-1, FR-2, FR-3, FR-4, FR-5, FR-6, FR-7, FR-8, FR-9, FR-10, FR-11, FR-12, FR-13, FR-14, NFR-1, NFR-2, NFR-3, NFR-4, NFR-5, NFR-6, NFR-7, NFR-8, OPS-2, OPS-4]
 sources:
-  - _bmad-output/planning-artifacts/prds/prd-Chhaap-2026-11-10/prd.md
-  - _bmad-output/planning-artifacts/prds/prd-Chhaap-2026-11-10/addendum.md
+  - _bmad-output/initiative-chhaap/prd-Chhaap-2026-11-10/prd-Chhaap-2026-11-10.md
+  - _bmad-output/initiative-chhaap/prd-Chhaap-2026-11-10/addendum.md
 companions: []
 ---
 

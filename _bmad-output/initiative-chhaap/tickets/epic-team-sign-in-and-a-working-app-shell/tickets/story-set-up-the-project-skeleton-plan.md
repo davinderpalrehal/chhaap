@@ -1,14 +1,15 @@
 ---
 title: 'Story 1.1: Set up the project skeleton'
-type: 'feature'
+ticket: '1'
+type: feature
 created: '2026-11-11'
-status: 'done'
-baseline_commit: 'ba4d1bba59a15931ee36198f41c8d4d0b5fd6ba9'
+status: done
+baseline_revision: 'ba4d1bba59a15931ee36198f41c8d4d0b5fd6ba9'
 route: 'dispatch'
 review_loop_iteration: 0
 context:
-  - '{project-root}/_bmad-output/planning-artifacts/architecture/architecture-Chhaap-2026-11-10/ARCHITECTURE-SPINE.md'
-  - '{project-root}/_bmad-output/implementation-artifacts/epic-1-context.md'
+  - '{project-root}/_bmad-output/initiative-chhaap/architecture-Chhaap-2026-11-10/architecture-Chhaap-2026-11-10.md'
+  - '{project-root}/_bmad-output/initiative-chhaap/archive-v6/epic-1-context.md'
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">
@@ -37,7 +38,7 @@ context:
 
 - Repo today: only `_bmad*`, `.claude`/`.agents`/`.codex`/`.gemini`, `README.md`, `.gitignore` (keep its entries). No `package.json`.
 - Spine Stack table and Deferred section -- add create-vue toolchain row and the styling decision; nothing else changes there.
-- `_bmad-output/implementation-artifacts/sprint-status.yaml` -- status is owned by the orchestrating session; do not edit.
+- `_bmad-output/initiative-chhaap/archive-v6/sprint-status.yaml` -- status is owned by the orchestrating session; do not edit.
 - Local machine: default `java` is 17; Java 21 lives at `/opt/homebrew/opt/openjdk@21` (firebase-tools 15 emulators need 21+). Use `JAVA_HOME=/opt/homebrew/opt/openjdk@21` for local emulator runs; CI uses `actions/setup-java` 21. Playwright browsers install with `npx playwright install`.
 - create-vue 3.24.0 scaffolds loose ranges (e.g. vitest ^4, pinia ^4.0.3); re-pin every Stack-table package exactly. It also adds oxlint + `eslint-plugin-oxlint`, `.vscode/`, `.editorconfig`; keep what lint needs, drop the rest at app level if duplicated at root.
 - Do not commit; the orchestrating session commits.

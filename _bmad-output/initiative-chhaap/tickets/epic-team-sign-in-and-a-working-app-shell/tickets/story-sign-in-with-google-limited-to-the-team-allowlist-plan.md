@@ -1,14 +1,15 @@
 ---
 title: 'Story 1.2: Sign in with Google, limited to the team allowlist'
-type: 'feature'
+ticket: '2'
+type: feature
 created: '2026-11-18'
-status: 'done'
-baseline_commit: 'f94edaf860947c165d6839358330f4f2c2c7b753'
+status: done
+baseline_revision: 'f94edaf860947c165d6839358330f4f2c2c7b753'
 route: 'dispatch'
 review_loop_iteration: 0
 context:
   - '{project-root}/AGENTS.md'
-  - '{project-root}/_bmad-output/implementation-artifacts/epic-1-context.md'
+  - '{project-root}/_bmad-output/initiative-chhaap/archive-v6/epic-1-context.md'
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">

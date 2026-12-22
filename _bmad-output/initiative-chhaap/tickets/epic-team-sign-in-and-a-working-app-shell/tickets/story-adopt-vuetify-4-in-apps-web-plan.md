@@ -1,14 +1,15 @@
 ---
 title: 'Story 1.5: Adopt Vuetify 4 in apps/web'
-type: 'feature'
+ticket: '5'
+type: feature
 created: '2026-11-12'
-status: 'done'
-baseline_commit: 'd5b3d8c5e4a7a9fd1297e2b46d0c79c7044da7ad'
+status: done
+baseline_revision: 'd5b3d8c5e4a7a9fd1297e2b46d0c79c7044da7ad'
 route: 'dispatch'
 review_loop_iteration: 0
 context:
   - '{project-root}/AGENTS.md'
-  - '{project-root}/_bmad-output/implementation-artifacts/epic-1-context.md'
+  - '{project-root}/_bmad-output/initiative-chhaap/archive-v6/epic-1-context.md'
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">

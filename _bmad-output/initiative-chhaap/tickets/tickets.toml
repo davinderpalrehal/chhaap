@@ -1,0 +1,39 @@
+[[epic]]
+id = 1
+slug = "epic-team-sign-in-and-a-working-app-shell"
+title = "Team sign-in and a working app shell"
+description = "Team members reach the real Chhaap with their Google account, nobody else gets in, and the owner controls who is on the team."
+covers = ["CAP-1", "CAP-2"]
+after = []
+
+[[epic]]
+id = 2
+slug = "epic-make-on-brand-print-ready-codes"
+title = "Make on-brand, print-ready codes"
+description = "A team member makes a code that is on brand and proven to scan, and sends the printer a file, without styling anything by hand."
+covers = ["CAP-3", "CAP-4", "CAP-5", "CAP-6", "CAP-12", "CAP-13", "CAP-14"]
+after = [{ epic = 1, needs = "team sign-in, the app shell and the production deploy route" }]
+
+[[epic]]
+id = 3
+slug = "epic-short-links-that-work-when-scanned"
+title = "Short links that work when scanned"
+description = "Every printed Chhaap code takes the person scanning it to the right place, and the owner hears first if it stops."
+covers = ["CAP-10", "CAP-11", "CAP-15"]
+after = [{ epic = 2, needs = "codes to redirect" }]
+
+[[epic]]
+id = 4
+slug = "epic-manage-printed-codes-over-time"
+title = "Manage printed codes over time"
+description = "A printed code can be redirected, paused or retired without reprinting, and the team can see who changed what."
+covers = ["CAP-7", "CAP-8", "CAP-9", "CAP-13"]
+after = [{ epic = 2, needs = "codes and the client library" }]
+
+[[epic]]
+id = 5
+slug = "epic-keep-the-data-safe"
+title = "Keep the data safe"
+description = "Data deleted by mistake can be brought back."
+covers = ["CAP-16"]
+after = [{ epic = 1, needs = "the production project" }, { epic = 2, needs = "real codes to back up and restore" }]
