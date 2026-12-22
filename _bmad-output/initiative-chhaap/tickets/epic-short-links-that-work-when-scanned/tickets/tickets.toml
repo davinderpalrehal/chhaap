@@ -1,0 +1,51 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Redirect short links"
+description = "Scanning an active code goes to its destination, and any other link says plainly that it cannot."
+verify = "On the emulators, an active slug returns a 302, a paused one the inactive-code page, and an unknown one not-found."
+covers = ["R1"]
+after = []
+hitl = false
+risk = "low"
+v6_key = "3-1-redirect-short-links"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-short-links-that-work-when-scanned/acceptance-criteria.md#story-31-redirect-short-links", "issue — https://github.com/davinderpalrehal/chhaap/issues/38"]
+
+[[entry]]
+id = 2
+type = "story"
+title = "Count scans"
+description = "Each handled scan adds one to its code's count, without ever delaying or breaking the redirect."
+verify = "The count rises by one per handled request, and a forced Firestore failure still returns the 302."
+covers = ["R2"]
+after = [1]
+hitl = false
+risk = "low"
+v6_key = "3-2-count-scans"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-short-links-that-work-when-scanned/acceptance-criteria.md#story-32-count-scans", "issue — https://github.com/davinderpalrehal/chhaap/issues/39"]
+
+[[entry]]
+id = 3
+type = "story"
+title = "Uptime monitor path"
+description = "A dedicated path shows whether the redirect works. The owner sets up a free outside monitor that checks it every 5 minutes and emails them."
+verify = "`/_up` succeeds normally and returns an error when Firestore cannot be read, and neither request changes any count."
+covers = ["R3"]
+after = [2]
+hitl = true
+risk = "low"
+v6_key = "3-3-uptime-monitor-path"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-short-links-that-work-when-scanned/acceptance-criteria.md#story-33-uptime-monitor-path", "issue — https://github.com/davinderpalrehal/chhaap/issues/40"]
+
+[[entry]]
+id = 4
+type = "story"
+title = "Go live on chhaap.link and measure it"
+description = "Short links work on the real domain, with caching and speed recorded. The owner points the chhaap.link DNS at Hosting, and someone in Kenya times the redirects."
+verify = "An active code redirects over HTTPS on chhaap.link, and a cached redirect from Kenya takes under 500 ms."
+covers = ["R1", "R4"]
+after = [3]
+hitl = true
+risk = "low"
+v6_key = "3-4-go-live-on-chhaap-link-and-measure-it"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-short-links-that-work-when-scanned/acceptance-criteria.md#story-34-go-live-on-chhaaplink-and-measure-it", "issue — https://github.com/davinderpalrehal/chhaap/issues/41"]

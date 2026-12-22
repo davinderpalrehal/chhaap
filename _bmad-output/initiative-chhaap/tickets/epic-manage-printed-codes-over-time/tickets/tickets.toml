@@ -1,0 +1,51 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Open a code and rename it"
+description = "Each code has a page with its details, downloads and change log, where a team member can rename it."
+verify = "A rename shows in the library and adds nothing to the change log, and an empty name is refused."
+covers = ["R2", "R4"]
+after = []
+hitl = false
+risk = "low"
+v6_key = "4-1-open-a-code-and-rename-it"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-manage-printed-codes-over-time/acceptance-criteria.md#story-41-open-a-code-and-rename-it", "issue — https://github.com/davinderpalrehal/chhaap/issues/42"]
+
+[[entry]]
+id = 2
+type = "story"
+title = "Point a code at a new destination"
+description = "A team member points a printed code at a new destination, and the change is logged."
+verify = "In production, a scanner reaches the new destination within an hour, and the log shows the old and new values."
+covers = ["R1"]
+after = [1]
+hitl = false
+risk = "low"
+v6_key = "4-2-point-a-code-at-a-new-destination"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-manage-printed-codes-over-time/acceptance-criteria.md#story-42-point-a-code-at-a-new-destination", "issue — https://github.com/davinderpalrehal/chhaap/issues/43"]
+
+[[entry]]
+id = 3
+type = "story"
+title = "Pause and reactivate a code"
+description = "A team member pauses a code after a warning and can make it active again, with both changes logged."
+verify = "Pausing asks for confirmation and logs the change, and reactivating logs it without a scan check."
+covers = ["R3"]
+after = [2]
+hitl = false
+risk = "low"
+v6_key = "4-3-pause-and-reactivate-a-code"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-manage-printed-codes-over-time/acceptance-criteria.md#story-43-pause-and-reactivate-a-code", "issue — https://github.com/davinderpalrehal/chhaap/issues/44"]
+
+[[entry]]
+id = 4
+type = "story"
+title = "Archive and unarchive a code"
+description = "A team member archives codes no longer in use and brings one back only if it still scans."
+verify = "An archived code leaves the default library view, and one that fails the check on the way back stays archived with the reason shown."
+covers = ["R3", "R4"]
+after = [3]
+hitl = false
+risk = "low"
+v6_key = "4-4-archive-and-unarchive-a-code"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-manage-printed-codes-over-time/acceptance-criteria.md#story-44-archive-and-unarchive-a-code", "issue — https://github.com/davinderpalrehal/chhaap/issues/45"]

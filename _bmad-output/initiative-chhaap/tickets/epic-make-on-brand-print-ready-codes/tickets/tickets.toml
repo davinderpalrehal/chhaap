@@ -1,0 +1,103 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Create and rename clients"
+description = "A team member creates a client with the approved default preset, and can rename it."
+verify = "Creating \"Acme\" and then \"acme\" is refused, a rename frees the old name, and there is no way to delete a client."
+covers = ["R1"]
+after = []
+hitl = false
+risk = "low"
+v6_key = "2-1-create-and-rename-clients"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-21-create-and-rename-clients", "issue — https://github.com/davinderpalrehal/chhaap/issues/30", "default preset — _bmad-output/initiative-chhaap/reference/default-preset/README.md"]
+
+[[entry]]
+id = 2
+type = "story"
+title = "Draw a code and prove it scans"
+description = "One renderer draws every code, and a scan check proves the drawing decodes to its own short link."
+verify = "The default preset passes at 2000 px and 160 px with and without a logo, and a near-zero-contrast preset fails with \"no-read\"."
+covers = ["R5"]
+after = [1]
+hitl = false
+risk = "low"
+v6_key = "2-2-draw-a-code-and-prove-it-scans"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-22-draw-a-code-and-prove-it-scans", "issue — https://github.com/davinderpalrehal/chhaap/issues/31", "default preset — _bmad-output/initiative-chhaap/reference/default-preset/README.md"]
+
+[[entry]]
+id = 3
+type = "story"
+title = "Edit a client's preset with live preview, history and restore"
+description = "A team member changes a client's style with a live preview, and can restore an earlier version. A save re-checks every code that is not archived."
+verify = "A save with one failing code changes nothing and names that code; a passing save adds a version that can be restored."
+covers = ["R2", "R5"]
+after = [2]
+hitl = false
+risk = "low"
+v6_key = "2-3-edit-a-client-s-preset-with-live-preview-history-and-restore"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-23-edit-a-clients-preset-with-live-preview-history-and-restore", "issue — https://github.com/davinderpalrehal/chhaap/issues/32"]
+
+[[entry]]
+id = 4
+type = "story"
+title = "Add a logo to a client's preset"
+description = "A team member uploads a PNG or SVG logo that appears on all of a client's codes."
+verify = "A PNG under 2 MB shows in the preview, a JPG or larger file is refused, and a logo over 30% of the code shows a warning only."
+covers = ["R3"]
+after = [3]
+hitl = false
+risk = "low"
+v6_key = "2-4-add-a-logo-to-a-client-s-preset"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-24-add-a-logo-to-a-clients-preset", "issue — https://github.com/davinderpalrehal/chhaap/issues/33"]
+
+[[entry]]
+id = 5
+type = "story"
+title = "Make a code for a client"
+description = "A team member makes a scannable, on-brand code from a destination and a name."
+verify = "A valid destination and name save a code that passed its check, and an invalid URL or empty name is refused."
+covers = ["R4", "R5"]
+after = [4]
+hitl = false
+risk = "low"
+v6_key = "2-5-make-a-code-for-a-client"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-25-make-a-code-for-a-client", "issue — https://github.com/davinderpalrehal/chhaap/issues/34"]
+
+[[entry]]
+id = 6
+type = "story"
+title = "Browse and search a client's library"
+description = "A team member sees all of a client's codes and finds one by part of its name."
+verify = "Typing part of a name in any case shows only matching codes, and archived codes appear only when asked for."
+covers = ["R6"]
+after = [5]
+hitl = false
+risk = "low"
+v6_key = "2-6-browse-and-search-a-client-s-library"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-26-browse-and-search-a-clients-library", "issue — https://github.com/davinderpalrehal/chhaap/issues/35"]
+
+[[entry]]
+id = 7
+type = "story"
+title = "Download a print-ready PDF or PNG"
+description = "A team member downloads any code with a current pass as a print-ready PDF or PNG."
+verify = "A downloaded PDF is one A4 page with a vector code that passes the scan check, and a code without a current pass offers no download."
+covers = ["R7"]
+after = [6]
+hitl = false
+risk = "low"
+v6_key = "2-7-download-a-print-ready-pdf-or-png"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-27-download-a-print-ready-pdf-or-png", "issue — https://github.com/davinderpalrehal/chhaap/issues/36"]
+
+[[entry]]
+id = 8
+type = "story"
+title = "Re-check codes after a renderer upgrade"
+description = "After the drawing libraries are upgraded, a team member re-checks a client's codes to make downloads available again."
+verify = "Raising the renderer version blocks downloads until \"re-check codes\" passes."
+covers = ["R5", "R7"]
+after = [7]
+hitl = false
+risk = "low"
+v6_key = "2-8-re-check-codes-after-a-renderer-upgrade"
+references = ["story criteria — _bmad-output/initiative-chhaap/tickets/epic-make-on-brand-print-ready-codes/acceptance-criteria.md#story-28-re-check-codes-after-a-renderer-upgrade", "issue — https://github.com/davinderpalrehal/chhaap/issues/37"]
