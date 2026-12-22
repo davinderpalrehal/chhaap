@@ -1,4 +1,5 @@
 ---
+type: prd
 title: "PRD: Chhaap"
 status: final
 created: 2026-11-10

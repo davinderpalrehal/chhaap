@@ -1,4 +1,5 @@
 ---
+type: brief
 title: "Product Brief: Chhaap"
 status: final
 created: 2026-11-10

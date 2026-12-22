@@ -1,6 +1,7 @@
 ---
+title: 'Architecture: Chhaap'
 name: 'Chhaap'
-type: architecture-spine
+type: architecture
 purpose: build-substrate
 altitude: feature
 paradigm: 'CQRS-lite on Firebase with a shared functional render core'
